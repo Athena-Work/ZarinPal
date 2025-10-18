@@ -1,0 +1,529 @@
+@media screen and (max-width: 1200px) {
+  header {
+    width: 940px;
+  }
+  main {
+    width: 40%;
+  }
+  .banner-image {
+    width: 50%;
+  }
+  section .section {
+    display: inline-block;
+    margin: 10px 30px;
+  }
+  .payment-detail {
+    width: 45%;
+  }
+  .payment-image {
+    width: 48%;
+  }
+  section .section2 {
+    display: inline-block;
+    margin: 10px auto;
+    gap: 20px;
+  }
+  .payment-detail2 {
+    width: 45%;
+    margin-right: 30px;
+  }
+  .payment-image2 {
+    width: 48%;
+  }
+
+  section .section3 {
+    display: inline-block;
+    margin: 10px auto;
+    width: 70%;
+    gap: 20px;
+  }
+  .payment-detail3 {
+    width: 45%;
+    margin-left: 30px;
+  }
+  .payment-image {
+    width: 40%;
+    margin-right: 10px;
+  }
+  .payment-image4 {
+    width: 50%;
+    margin-right: 10px;
+  }
+  .payment-image5 {
+    width: 40%;
+    margin-right: 10px;
+  }
+  section .section4 {
+    display: inline-block;
+    margin: 10px auto;
+    width: 60%;
+    justify-content: space-between;
+  }
+  .payment-detail4 {
+    width: 35%;
+    margin-right: 30px;
+  }
+  section .section5 {
+    display: inline-block;
+    margin: 10px auto;
+    width: 70%;
+    gap: 20px;
+  }
+  .service {
+    flex-direction: column;
+    justify-content: center;
+    width: 924px;
+    padding: 0 8px;
+  }
+  .service-one {
+    width: 100%;
+    margin-top: 40px;
+  }
+  .service-two {
+    width: 100%;
+    margin-top: 10px;
+  }
+  .first-item,
+  .second-item,
+  .third-item,
+  .forth-item {
+    border: none;
+  }
+  .invite{
+    width: 80%;
+    padding: 0 35px;
+  }
+  .support{
+    width: 880px;
+  }
+  #footer{
+    width: 900px;
+    justify-content: space-between;
+  }
+}
+@media screen and (max-width: 990px) {
+  header {
+    width: auto;
+    padding: 20px 60px;
+  }
+  header li:last-child a {
+    display: none;
+  }
+  header li a {
+    margin: 0 10px;
+  }
+  .bank-image {
+    display: none;
+  }
+  .main {
+    display: block;
+    padding: 20px 20px 60px 20px;
+  }
+  .main-titles {
+    text-align: center;
+    width: 100%;
+  }
+  .main-title2 {
+    margin-top: 10px;
+    font-size: 1rem;
+  }
+  .main-buttons {
+    justify-content: center;
+    margin: 20px 15px;
+  }
+  .section {
+    display: flex;
+    flex-direction: column;
+    width: 500px;
+    height: 900px;
+  }
+  .payment-image {
+    width: 100%;
+    gap: 0;
+  }
+  .payment-image img {
+    margin: 0 auto;
+  }
+  .payment-detail {
+    width: 100%;
+    margin: 0px 10px;
+  }
+  .section2 {
+    display: flex;
+    flex-direction: column;
+    width: 500px;
+    height: 900px;
+    gap: 0px;
+  }
+  .payment-image2 {
+    width: 100%;
+    gap: 0;
+  }
+  .payment-image2 img {
+    margin: 0 auto;
+  }
+  .payment-detail2 {
+    width: 100%;
+    margin: 0px 10px;
+  }
+
+  .section3 {
+    display: flex;
+    flex-direction: column;
+    width: 500px;
+    height: 900px;
+    gap: 0px;
+  }
+  .payment-image3 {
+    width: 100%;
+    gap: 0;
+  }
+  .payment-image3 img {
+    margin: 0 auto;
+  }
+  .payment-detail3 {
+    width: 100%;
+    margin: 0px 10px;
+  }
+
+  .section4 {
+    display: flex;
+    flex-direction: column;
+    width: 500px;
+    height: 800px;
+    gap: 0px;
+  }
+  .payment-image4 {
+    width: 100%;
+    gap: 0;
+  }
+  .payment-detail4 {
+    width: 100%;
+    margin: 0px 10px;
+  }
+
+  .payment-image4 img {
+    margin: 0 auto;
+  }
+  .section5 {
+    display: flex;
+    flex-direction: column;
+    width: 500px;
+    height: 900px;
+    gap: 0px;
+  }
+  .payment-image5 {
+    width: 100%;
+    gap: 0;
+  }
+  .payment-image5 img {
+    margin: 0 auto;
+  }
+  .service {
+    width: auto;
+    padding: 0 35px;
+    text-align: center;
+  }
+  .service-one h3 {
+    font-size: 1.6rem;
+  }
+  .service-one p {
+    width: 100%;
+  }
+  .support{
+    width: 90%;
+  }
+  .info .times{
+    font-size: 1.2rem;
+  }
+ .info .call .number-title{
+    font-size: 1.2rem;
+  }
+   .info .call .number{
+    font-size: 1.2rem;
+  }
+.request a{
+  font-size: 1.2rem;
+} 
+#footer {
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    width: 100%;
+  }
+
+
+  .footer-column:not(.social) {
+   display: flex;
+   margin: 10px auto;
+    margin-bottom: 25px;
+  }
+
+
+  .social {
+    flex-basis: 100%;
+    border-top: 1px solid #dcdcdc;
+    padding-top: 20px;
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .social-media {
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+}
+
+@media screen and (max-width: 790px) {
+  header .menu-items {
+    display: none;
+  }
+
+  header {
+    width: auto;
+    padding: 10px 8px;
+  }
+  .hamburger-menu {
+    display: block;
+  }
+  .section {
+    height: 800px;
+  }
+  .payment-detail {
+    margin: 0 auto;
+    text-align: center;
+  }
+  .payment-title3 {
+    text-align: justify;
+  }
+  .payment-buttons {
+    justify-content: center;
+  }
+  .section {
+    height: 900px;
+  }
+  .payment-detail2 {
+    margin: 0 auto;
+    text-align: center;
+  }
+  .payment-title3 {
+    text-align: justify;
+  }
+  .payment-buttons2 {
+    justify-content: center;
+  }
+
+  .payment-detail3 {
+    margin: 0 auto;
+    text-align: center;
+  }
+  .payment-title3 {
+    text-align: justify;
+  }
+  .payment-buttons3 {
+    justify-content: center;
+  }
+  .title-description {
+    font-size: 1.2rem;
+  }
+  .invite h3{
+font-size: 1.6rem;
+  }
+  .support{
+    flex-direction: column;align-items: flex-start;
+    background: none;
+  }
+  .request a{
+    background-color: #fbf6f1;
+    padding: 5px 20px;
+    border-radius: 35px;
+    margin-top: 20px;
+    -webkit-border-radius: 35px;
+    -moz-border-radius: 35px;
+    -ms-border-radius: 35px;
+    -o-border-radius: 35px;
+}
+  #footer {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+    width: 100%;
+  }
+
+  .footer-column {
+    display: flex;
+    flex-direction: column;
+    margin: 10px 83px;
+  }
+
+ 
+  .social {
+    grid-column: 1 / -1;
+    border-top: 1px solid #dcdcdc;
+    padding-top: 20px;
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .social-media {
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+}
+ 
+@media screen and (max-width: 575px) {
+  .main {
+    margin: 25px 29px;
+  }
+  .main-title h3 {
+    font-size: 1.2rem;
+    text-align: right;
+  }
+  .main-title2 {
+    font-size: 0.9rem;
+    text-align: justify;
+  }
+  .payment-image {
+    display: none;
+  }
+  .section {
+    height: 400px;
+    gap: 0;
+    display: block;
+  }
+  .payment-detail {
+    margin: 0 auto;
+    text-align: center;
+    gap: 0;
+    width: 400px;
+    margin-top: 25px;
+  }
+  .payment-title3 {
+    text-align: justify;
+  }
+  .payment-buttons {
+    justify-content: center;
+  }
+  .section2 {
+    height: 400px;
+    gap: 0;
+    display: block;
+  }
+  .payment-image2 {
+    display: none;
+  }
+  .payment-detail2 {
+    margin: 0 auto;
+    text-align: center;
+    height: 400px;
+    width: 400px;
+    margin-top: 85px;
+  }
+  .payment-title3 {
+    text-align: justify;
+  }
+  .payment-buttons2 {
+    justify-content: center;
+  }
+
+  .section3 {
+    height: 400px;
+    gap: 0;
+    display: block;
+  }
+  .payment-image3 {
+    display: none;
+  }
+  .payment-detail3 {
+    margin: 0 auto;
+    text-align: center;
+    height: 400px;
+    width: 400px;
+    margin-top: 25px;
+  }
+  .payment-title3 {
+    text-align: justify;
+  }
+  .payment-buttons3 {
+    justify-content: center;
+  }
+  .payment-detail4 {
+    margin: 0 auto;
+    text-align: center;
+    height: 400px;
+    width: 400px;
+    margin-top: 77px;
+  }
+  .section4 {
+    height: 400px;
+    gap: 0;
+    display: block;
+  }
+  .section5 {
+    height: 400px;
+    gap: 0;
+    display: block;
+  }
+  .payment-image4 {
+    display: none;
+  }
+  .payment-image5 {
+    display: none;
+  }
+  .service-one{
+    width: 443px;
+  }
+  .service-two {
+    display: grid;
+    grid-template-columns: 1fr;
+    width: 500px;
+  }
+   .first-item,
+  .second-item,
+  .third-item,
+  .forth-item {
+   width: 90%;
+  }
+  .invite{
+    height: 180px;
+    width: 514px;
+    margin: 0 10px;
+  }
+  .invite h3{
+    font-size: 1.2rem;
+  }
+  .invite p{
+    font-size: 1rem;
+  }
+  .support{
+  width: 50%;
+    padding: 0;
+    margin: 50px 30px;
+
+  }
+  .line{
+    display: none;
+  }
+  .info{
+     display: flex;
+    flex-direction: column;
+  }
+  .info .times{
+    font-size: 0.95rem;
+  }
+  .info .call .number-title{
+    font-size: 0.95rem;
+  }
+  .info .call .number{
+    font-size: 0.95rem;
+  }
+  .footer-title{
+      font-size: 0.95rem;
+  }
+  .footer-title li a{
+    font-size: 0.95rem;
+  }
+}
